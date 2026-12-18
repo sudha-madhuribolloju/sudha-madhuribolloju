@@ -55,9 +55,16 @@ I combine **automation, cloud engineering, Python, and AI** to design and develo
 
 `PostgreSQL` `Supabase`
 
-### Automation
+###RPA & Automation
 
-`n8n`  `Workflow Automation` `AI Automation`
+- UiPath Studio
+- UiPath Orchestrator
+- REFramework
+- Workflow Automation
+- Robotic Process Automation (RPA)
+- VB.NET
+- Exception Handling
+- Queues, Assets and Scheduling
 
 ### Development Tools
 
