@@ -15,9 +15,13 @@ I'm continuously learning, experimenting, and building projects at the intersect
 
 ### 🚀 Career Journey
 
-**RPA & Automation → AI Engineering → Generative AI → Agentic AI**
+**RPA & Intelligent Automation → Cloud Engineering → AI Engineering → Generative AI → Agentic AI**
 
-My experience in automation provided a strong foundation for building intelligent systems, and I’m now combining **automation, AI, cloud, and software engineering** to create practical and scalable AI solutions.
+My career journey began with RPA and workflow automation, where I developed a strong foundation in process automation, enterprise application integration, and problem-solving. I expanded my expertise into AWS Cloud Engineering, working with cloud infrastructure, deployments, Linux, Docker, and CI/CD practices.
+
+Building on this foundation, I transitioned into AI Engineering and Generative AI, developing Python-based applications, LLM-powered solutions, and RAG pipelines. Today, I focus on Agentic AI, building intelligent systems using LangChain, LangGraph, CrewAI, and MCP.
+
+I combine **automation, cloud engineering, Python, and AI** to design and develop practical, scalable, and intelligent solutions that solve real-world business challenges.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
