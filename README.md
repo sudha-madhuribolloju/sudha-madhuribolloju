@@ -55,7 +55,7 @@ I combine **automation, cloud engineering, Python, and AI** to design and develo
 
 `PostgreSQL` `Supabase`
 
-###RPA & Automation
+### RPA & Automation
 
 - UiPath Studio
 - UiPath Orchestrator
